@@ -149,6 +149,12 @@
 - [Laser die cutting and converting](https://phasexlaser.com/packaging-laser-service/laser-die-cutting-converting/):
   Highcon Euclid, Beam and Pulse, SEI Laser, Spartanics, LasX, Preco, Delta ModTech,
   Cartes, AB Graphic, Kama, Bobst, eurolaser, Smag Graphique, Golden Laser.
+- [Preco laser system service](https://phasexlaser.com/packaging-laser-service/preco-laser-service/):
+  Independent service and repair for Preco web-fed laser perforation, scoring and
+  converting systems. Source, beam delivery, controls, motion, cooling and extraction.
+  Published families read from Preco's own equipment index: FireFly, BeeLine,
+  FlashLite, Nexus, FlexPro, Mini FlexPro, WebPro, Wide WebPro, FlashLite G.
+  French, Spanish and German: /fr/, /es/ and /de/ under the same path.
 - [Coding and marking](https://phasexlaser.com/packaging-laser-service/packaging-coding-marking/):
   Domino, Videojet, Markem-Imaje, Macsa ID, Keyence, FOBA, Telesis, Matthews, Linx,
   Leibinger, REA JET, Koenig & Bauer Coding, Panasonic.
