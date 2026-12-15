@@ -1,0 +1,434 @@
+{
+  "_what_this_is": "Provenance register for every content image and clip in the public tree. One record per asset. tools/check_media_provenance.py reads it and fails the build on an asset that has no record, on a record that is incomplete, and on a stock or representative asset whose on-page caption does not say so.",
+  "_why": "The post-publish audit could not tell whether the six root JPEGs are PhaseX's own work or licensed stock, because this repository holds no licence record at all. If they are ours they are the only real proof on the site and we are wasting them by not saying so; if they are stock they are an undisclosed credibility gap. Neither state is acceptable and neither is guessable, so the register records what is actually known and the gate refuses to let the question be forgotten again.",
+  "_written": "2026-11-24",
+  "provenance_classes": {
+    "phasex_own": "Photographed or drawn by PhaseX. Publishable only with: ownership of the file, written customer permission where a customer site, machine or part appears, and a confidentiality check for nameplates, serial numbers, order numbers, screens and faces. Caption names it as PhaseX work.",
+    "phasex_schematic": "Original PhaseX drawing, no customer material. Caption says it is a schematic and representative of the equipment class, not a record of completed work.",
+    "licensed_stock": "Licensed third-party material. Requires an archived receipt or licence identifier in licence.evidence. Caption must state that it is representative material and not a PhaseX facility or a record of completed work.",
+    "unverified": "Present in the tree with no licence record and no ownership statement. Not publishable as new placement. Existing placements are listed here so the gap is visible and decidable; they are not silently blessed."
+  },
+  "publication_rules": {
+    "never_publish": [
+      "a preview or watermarked file",
+      "a file without a licence record or an ownership statement",
+      "a customer name, logo, nameplate, serial number, order number or work order",
+      "an operator or customer staff member's face or name",
+      "an on-screen control, parameter, setting, threshold or recipe",
+      "a fixture, probe placement or sequence that shows how work is performed"
+    ],
+    "caption_required": true,
+    "alt_required": true,
+    "dimensions_required": true,
+    "lazy_load_required_below_fold": true
+  },
+  "assets": [
+    {
+      "file": "/assets/showcase/semiconductor-advanced-packaging.svg",
+      "variants": [
+        ".svg",
+        ".fr.svg",
+        ".es.svg",
+        ".de.svg"
+      ],
+      "class": "phasex_schematic",
+      "licence": {
+        "status": "owned",
+        "evidence": "drawn for this site; no third-party material"
+      },
+      "caption_states_provenance": true,
+      "placements": [
+        "/",
+        "/fr/",
+        "/es/",
+        "/de/"
+      ]
+    },
+    {
+      "file": "/assets/showcase/battery-emobility.svg",
+      "variants": [
+        ".svg",
+        ".fr.svg",
+        ".es.svg",
+        ".de.svg"
+      ],
+      "class": "phasex_schematic",
+      "licence": {
+        "status": "owned",
+        "evidence": "drawn for this site; no third-party material"
+      },
+      "caption_states_provenance": true,
+      "placements": [
+        "/",
+        "/fr/",
+        "/es/",
+        "/de/"
+      ]
+    },
+    {
+      "file": "/assets/showcase/scientific-ultrafast-laboratory.svg",
+      "variants": [
+        ".svg",
+        ".fr.svg",
+        ".es.svg",
+        ".de.svg"
+      ],
+      "class": "phasex_schematic",
+      "licence": {
+        "status": "owned",
+        "evidence": "drawn for this site; no third-party material"
+      },
+      "caption_states_provenance": true,
+      "placements": [
+        "/",
+        "/fr/",
+        "/es/",
+        "/de/"
+      ]
+    },
+    {
+      "file": "/assets/showcase/packaging-plate-imaging-coding.svg",
+      "variants": [
+        ".svg",
+        ".fr.svg",
+        ".es.svg",
+        ".de.svg"
+      ],
+      "class": "phasex_schematic",
+      "licence": {
+        "status": "owned",
+        "evidence": "drawn for this site; no third-party material"
+      },
+      "caption_states_provenance": true,
+      "placements": [
+        "/",
+        "/fr/",
+        "/es/",
+        "/de/"
+      ]
+    },
+    {
+      "file": "/assets/showcase/robotic-welding-cladding-ded.svg",
+      "variants": [
+        ".svg",
+        ".fr.svg",
+        ".es.svg",
+        ".de.svg"
+      ],
+      "class": "phasex_schematic",
+      "licence": {
+        "status": "owned",
+        "evidence": "drawn for this site; no third-party material"
+      },
+      "caption_states_provenance": true,
+      "placements": [
+        "/",
+        "/fr/",
+        "/es/",
+        "/de/"
+      ]
+    },
+    {
+      "file": "/why-tech.jpg",
+      "class": "unverified",
+      "licence": {
+        "status": "no_record_in_this_repository",
+        "evidence": null
+      },
+      "caption_states_provenance": false,
+      "caption_now": "Board-level repair · fiber laser electronics",
+      "placements": [
+        "/",
+        "/fr/",
+        "/es/",
+        "/de/"
+      ],
+      "required_action": "Owner states whether this is PhaseX work or licensed stock. If PhaseX work: confirm ownership, customer permission and confidentiality, then say so in the caption. If stock: archive the licence identifier here and mark the caption as representative material.",
+      "blocking": "not a new placement; already live"
+    },
+    {
+      "file": "/comp-source.jpg",
+      "class": "unverified",
+      "licence": {
+        "status": "no_record_in_this_repository",
+        "evidence": null
+      },
+      "caption_states_provenance": false,
+      "caption_now": "Laser sources & power",
+      "placements": [
+        "/",
+        "/fr/",
+        "/es/",
+        "/de/"
+      ],
+      "required_action": "Same decision as /why-tech.jpg.",
+      "blocking": "not a new placement; already live"
+    },
+    {
+      "file": "/comp-cable.jpg",
+      "class": "unverified",
+      "licence": {
+        "status": "no_record_in_this_repository",
+        "evidence": null
+      },
+      "caption_states_provenance": false,
+      "caption_now": "Fiber cables & QBH connectors",
+      "placements": [
+        "/",
+        "/fr/",
+        "/es/",
+        "/de/"
+      ],
+      "required_action": "Same decision as /why-tech.jpg. This is the one existing asset whose subject matches the fiber delivery cable page, so its status decides whether slot 2 of that page can be filled from material already in hand.",
+      "blocking": "not a new placement; already live"
+    },
+    {
+      "file": "/comp-control.jpg",
+      "class": "unverified",
+      "licence": {
+        "status": "no_record_in_this_repository",
+        "evidence": null
+      },
+      "caption_states_provenance": false,
+      "caption_now": "Control & drive electronics",
+      "placements": [
+        "/",
+        "/fr/",
+        "/es/",
+        "/de/"
+      ],
+      "required_action": "Same decision as /why-tech.jpg.",
+      "blocking": "not a new placement; already live"
+    },
+    {
+      "file": "/why-phasex.jpg",
+      "class": "unverified",
+      "licence": {
+        "status": "no_record_in_this_repository",
+        "evidence": null
+      },
+      "caption_states_provenance": false,
+      "caption_now": "Cutting heads",
+      "placements": [
+        "/",
+        "/fr/",
+        "/es/",
+        "/de/"
+      ],
+      "required_action": "Same decision as /why-tech.jpg, plus one of its own: the file is named why-phasex.jpg and is captioned as a cutting head. Either the filename or the placement is wrong, and a reused file under a borrowed caption is the pattern a reader notices first.",
+      "blocking": "not a new placement; already live"
+    },
+    {
+      "file": "/retrofit.jpg",
+      "class": "unverified",
+      "licence": {
+        "status": "no_record_in_this_repository",
+        "evidence": null
+      },
+      "caption_states_provenance": false,
+      "caption_now": "Source · CNC · drives · servo motors",
+      "placements": [
+        "/",
+        "/fr/",
+        "/es/",
+        "/de/"
+      ],
+      "required_action": "Same decision as /why-tech.jpg.",
+      "blocking": "not a new placement; already live"
+    },
+    {
+      "file": "/assets/media/optical-bench.mp4",
+      "poster": "/assets/media/optical-bench-poster.jpg",
+      "class": "licensed_stock",
+      "licence": {
+        "status": "licensed",
+        "evidence": "account licence receipt not archived in this repository"
+      },
+      "caption_states_provenance": true,
+      "placements": [
+        "/scientific-laser-repair/ and locales"
+      ]
+    },
+    {
+      "file": "/assets/media/converting-line.mp4",
+      "poster": "/assets/media/converting-line-poster.jpg",
+      "class": "licensed_stock",
+      "licence": {
+        "status": "licensed",
+        "evidence": "account licence receipt not archived in this repository"
+      },
+      "caption_states_provenance": true,
+      "placements": [
+        "/packaging-laser-service/ and locales"
+      ]
+    },
+    {
+      "file": "/assets/media/cladding-cell.mp4",
+      "poster": "/assets/media/cladding-cell-poster.jpg",
+      "class": "licensed_stock",
+      "licence": {
+        "status": "licensed",
+        "evidence": "account licence receipt not archived in this repository"
+      },
+      "caption_states_provenance": true,
+      "placements": [
+        "/industrial-laser-service/applications/robotic-welding-cladding-ded-service/ and locales"
+      ]
+    },
+    {
+      "file": "/assets/media/sheet-metal-cutting.mp4",
+      "poster": "/assets/media/sheet-metal-cutting-poster.jpg",
+      "class": "licensed_stock",
+      "licence": {
+        "status": "licensed",
+        "evidence": "account licence receipt not archived in this repository"
+      },
+      "caption_states_provenance": true,
+      "placements": [
+        "/industrial-laser-service/laser-cutting-machine-repair/ and locales"
+      ]
+    },
+    {
+      "file": "/assets/media/packaging-cardboard-laser.mp4",
+      "poster": "/assets/media/packaging-cardboard-laser-poster.jpg",
+      "class": "licensed_stock",
+      "licence": {
+        "status": "licensed",
+        "evidence": "account licence receipt not archived in this repository"
+      },
+      "caption_states_provenance": true,
+      "placements": [
+        "home page rotator and locales"
+      ]
+    },
+    {
+      "file": "/hero-poster.jpg",
+      "class": "unverified",
+      "licence": {
+        "status": "no_record_in_this_repository",
+        "evidence": null
+      },
+      "caption_states_provenance": false,
+      "placements": [
+        "referenced from CSS or the rotator, not from an <img>"
+      ],
+      "required_action": "Confirm whether this is a frame of a licensed clip or a separate asset, and record it.",
+      "blocking": "not a new placement; already live"
+    },
+    {
+      "file": "/contact-bg.jpg",
+      "class": "unverified",
+      "licence": {
+        "status": "no_record_in_this_repository",
+        "evidence": null
+      },
+      "placements": [
+        "decorative background, no <img>"
+      ],
+      "required_action": "Record provenance. Decorative use still needs a licence."
+    },
+    {
+      "file": "/dealers-bg.jpg",
+      "class": "unverified",
+      "licence": {
+        "status": "no_record_in_this_repository",
+        "evidence": null
+      },
+      "placements": [
+        "decorative background, no <img>"
+      ],
+      "required_action": "Record provenance. Decorative use still needs a licence."
+    },
+    {
+      "file": "/how-bg.jpg",
+      "class": "unverified",
+      "licence": {
+        "status": "no_record_in_this_repository",
+        "evidence": null
+      },
+      "placements": [
+        "decorative background, no <img>"
+      ],
+      "required_action": "Record provenance. Decorative use still needs a licence."
+    },
+    {
+      "file": "/launch-card.jpg",
+      "class": "unverified",
+      "licence": {
+        "status": "no_record_in_this_repository",
+        "evidence": null
+      },
+      "placements": [
+        "not referenced from any page in this tree"
+      ],
+      "required_action": "Record provenance, or remove the file if nothing uses it."
+    },
+    {
+      "file": "/phasex-logo.png",
+      "class": "phasex_own",
+      "licence": {
+        "status": "owned",
+        "evidence": "PhaseX wordmark"
+      },
+      "caption_states_provenance": false,
+      "caption_exempt": "brand mark, not content",
+      "placements": [
+        "every page"
+      ]
+    },
+    {
+      "file": "/phasex-mark.png",
+      "class": "phasex_own",
+      "licence": {
+        "status": "owned",
+        "evidence": "PhaseX mark"
+      },
+      "caption_exempt": "brand mark, not content",
+      "placements": [
+        "icon use"
+      ]
+    },
+    {
+      "file": "/assets/media/preco/converting-line-rotary-1280.jpg",
+      "variants": [],
+      "class": "licensed_stock",
+      "licence": {
+        "status": "licensed",
+        "evidence": "frame of /assets/media/converting-line.mp4, which is recorded in this register; detail in tools/preco-media-manifest.json"
+      },
+      "caption_states_provenance": true,
+      "placements": [
+        "/packaging-laser-service/preco-laser-service/ and locales"
+      ],
+      "manifest": "tools/preco-media-manifest.json"
+    },
+    {
+      "file": "/assets/media/preco/co2-head-board-1280.jpg",
+      "variants": [],
+      "class": "licensed_stock",
+      "licence": {
+        "status": "licensed",
+        "evidence": "frame of /assets/media/packaging-cardboard-laser.mp4, which is recorded in this register; detail in tools/preco-media-manifest.json"
+      },
+      "caption_states_provenance": true,
+      "placements": [
+        "/packaging-laser-service/preco-laser-service/ and locales"
+      ],
+      "manifest": "tools/preco-media-manifest.json"
+    },
+    {
+      "file": "/assets/media/preco/operator-flatbed-cutting-1280.jpg",
+      "variants": [],
+      "class": "licensed_stock",
+      "licence": {
+        "status": "licensed",
+        "evidence": "Envato item_id 3bab3d32-dc0d-4d6b-917c-4857237a3fad; detail in tools/preco-media-manifest.json"
+      },
+      "caption_states_provenance": true,
+      "placements": [
+        "/packaging-laser-service/preco-laser-service/ and locales"
+      ],
+      "manifest": "tools/preco-media-manifest.json"
+    }
+  ]
+}
