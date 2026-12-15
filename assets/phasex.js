@@ -185,8 +185,18 @@
         if(etype.options[i].getAttribute('data-sector')===sec){ etype.selectedIndex=i; break; }
       }
     }
+    /* `brand` is the older spelling and it was never read, so every
+       ?brand=raycus style link on the site arrived at an empty form and the
+       visitor had to retype the manufacturer. Rather than rewrite hundreds of
+       links, `manufacturer` is read first and `brand` is accepted as an alias
+       behind it. An explicit manufacturer always wins; brand only fills the gap.
+       The value is written as it arrives - a slug such as "gw-lasertech" is
+       still a recognisable answer, and inventing a prettier capitalisation
+       would mangle names like GW LaserTech and SPGPrints. */
     [['manufacturer','mfr'],['model','model'],['city','city'],['serial','serial']].forEach(function(pair){
-      var v=q.get(pair[0]), el=document.getElementById(pair[1]);
+      var v=q.get(pair[0]);
+      if(pair[0]==='manufacturer' && !v) v=q.get('brand');
+      var el=document.getElementById(pair[1]);
       if(v && el && !el.value) el.value=v;           /* value assignment only, never innerHTML */
     });
     var us=document.getElementById('urgency');

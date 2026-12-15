@@ -1,1 +1,6 @@
-tools/
+tools/*
+!tools/check_intake_params.py
+!tools/intake_prefill_test.mjs
+!tools/check_media_provenance.py
+!tools/media-provenance.json
+!tools/preco-media-manifest.json

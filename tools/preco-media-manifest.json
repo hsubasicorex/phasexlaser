@@ -1,0 +1,143 @@
+{
+  "_what_this_is": "Media manifest for the Preco web and converting page. One record per published image file. check_media_provenance.py reads it; an image on that page with no record here does not ship.",
+  "_rule": "Real photographs only. No generated image, no rendering, no schematic, no icon, no OEM product shot. Every file here is a frame of licensed footage already held in this repository, so the licence that covers the clip covers the frame.",
+  "_written": "2026-12-15",
+  "_route": "/packaging-laser-service/preco-laser-service/ and /fr/, /es/, /de/",
+  "assets": [
+    {
+      "id": "converting-line-rotary",
+      "files": {
+        "/assets/media/preco/converting-line-rotary-640.jpg": {
+          "bytes": 24964,
+          "width": 640,
+          "height": 360,
+          "sha256_16": "a1afa509a0f960b2"
+        },
+        "/assets/media/preco/converting-line-rotary-640.webp": {
+          "bytes": 15928,
+          "width": 640,
+          "height": 360,
+          "sha256_16": "ee9389e8b4cb07eb"
+        },
+        "/assets/media/preco/converting-line-rotary-1280.jpg": {
+          "bytes": 55204,
+          "width": 1280,
+          "height": 720,
+          "sha256_16": "3b9aaac8bc56e43f"
+        },
+        "/assets/media/preco/converting-line-rotary-1280.webp": {
+          "bytes": 34114,
+          "width": 1280,
+          "height": 720,
+          "sha256_16": "7620586d0ca4e622"
+        }
+      },
+      "provider": "Envato (account licence held by the owner)",
+      "source_asset": "repository clip /assets/media/converting-line.mp4",
+      "asset_id": "frame extracted from converting-line.mp4 held in this repository",
+      "licence_type": "licensed_stock, frame of an already-licensed clip",
+      "licence_evidence": "account licence receipt not archived in this repository; the clip itself is recorded in tools/media-provenance.json",
+      "downloaded": "clip held in repository since 2026-11-04; frame extracted 2026-12-15",
+      "real_or_representative": "real photograph of real equipment, used as representative of the equipment class",
+      "limit_of_use": "mechanical converting line, not a laser system, not Preco, not PhaseX",
+      "alt_idea": "Rotary converting cylinder running board stock, with guide rollers and stripped waste.",
+      "caption_idea": "Converting line of the class a Preco laser is built into; mechanical converting, not laser.",
+      "used_in": "#who, lead image (LCP)",
+      "faces_or_identifiers": "none visible: no faces, no brand marks, no nameplates, no serial numbers"
+    },
+    {
+      "id": "co2-head-board",
+      "files": {
+        "/assets/media/preco/co2-head-board-640.jpg": {
+          "bytes": 11613,
+          "width": 640,
+          "height": 360,
+          "sha256_16": "e9e2a2acedd8c5c5"
+        },
+        "/assets/media/preco/co2-head-board-640.webp": {
+          "bytes": 5626,
+          "width": 640,
+          "height": 360,
+          "sha256_16": "f29c32fb977c3290"
+        },
+        "/assets/media/preco/co2-head-board-1280.jpg": {
+          "bytes": 32731,
+          "width": 1280,
+          "height": 720,
+          "sha256_16": "4e9a8b05b8152367"
+        },
+        "/assets/media/preco/co2-head-board-1280.webp": {
+          "bytes": 17136,
+          "width": 1280,
+          "height": 720,
+          "sha256_16": "c9a40c20b5ff7709"
+        }
+      },
+      "provider": "Envato (account licence held by the owner)",
+      "source_asset": "repository clip /assets/media/packaging-cardboard-laser.mp4",
+      "asset_id": "frame extracted from packaging-cardboard-laser.mp4 held in this repository",
+      "licence_type": "licensed_stock, frame of an already-licensed clip",
+      "licence_evidence": "account licence receipt not archived in this repository; the clip itself is recorded in tools/media-provenance.json",
+      "downloaded": "clip held in repository since 2026-11-04; frame extracted 2026-12-15",
+      "real_or_representative": "real photograph of real equipment, used as representative of the equipment class",
+      "limit_of_use": "flat-bed laser head on board stock, not a web system, not Preco, not PhaseX",
+      "alt_idea": "CO2 laser head with brass nozzle cutting board stock on a gantry, beam visible at the work.",
+      "caption_idea": "Head, nozzle and beam delivery of the class this page evaluates; flat bed, not a moving web.",
+      "used_in": "#scope",
+      "faces_or_identifiers": "none visible: no faces, no brand marks, no nameplates, no serial numbers"
+    },
+    {
+      "id": "operator-flatbed-cutting",
+      "files": {
+        "/assets/media/preco/operator-flatbed-cutting-640.jpg": {
+          "bytes": 21638,
+          "width": 640,
+          "height": 360,
+          "sha256_16": "ddeaab66b9c8e6c2"
+        },
+        "/assets/media/preco/operator-flatbed-cutting-640.webp": {
+          "bytes": 11850,
+          "width": 640,
+          "height": 360,
+          "sha256_16": "b2879d7f8f01d5db"
+        },
+        "/assets/media/preco/operator-flatbed-cutting-1280.jpg": {
+          "bytes": 53891,
+          "width": 1280,
+          "height": 720,
+          "sha256_16": "d0def294d201d7ad"
+        },
+        "/assets/media/preco/operator-flatbed-cutting-1280.webp": {
+          "bytes": 28908,
+          "width": 1280,
+          "height": 720,
+          "sha256_16": "6c46019f082b9df5"
+        }
+      },
+      "provider": "Envato",
+      "source_file": "man-using-tablet-next-to-cutting-machine-2026-10-02-17-58-08-utc.mp4",
+      "source_asset": "licensed Envato stock clip supplied by the owner via host staging",
+      "asset_id": "Envato item_id 3bab3d32-dc0d-4d6b-917c-4857237a3fad",
+      "derived_frame": "frame at 1.600 s of a 13.000 s clip, 1920x1080 source",
+      "licence_type": "licensed_stock, frame of a licensed clip",
+      "download_evidence": {
+        "source": "macOS kMDItemWhereFroms on the delivered file",
+        "downloaded_utc": "2026-12-02T00:59:47Z",
+        "referrer": "https://app.envato.com/",
+        "note": "signed URL and token deliberately not recorded here. This shows the file was downloaded from Envato under an account session; it is NOT a licence receipt."
+      },
+      "licence_evidence": "licence receipt is NOT archived in this repository; the owner holds it in the Envato account",
+      "downloaded": "2026-12-02; frame extracted 2026-12-15",
+      "real_or_representative": "real photograph of real equipment and a real person, used as representative of the equipment class",
+      "limit_of_use": "an operator at a flat-bed cutting machine. Not an inspection, not a measurement, not a result, not Preco equipment, not a PhaseX facility, not completed work.",
+      "alt_idea": "Operator in work clothing holding a tablet beside a large-format flat-bed cutting machine.",
+      "caption_idea": "Work on this equipment happens at the machine, with the line in front of you. Representative equipment of the class, not Preco equipment, not a PhaseX facility and not a record of completed work.",
+      "used_in": "#how",
+      "faces_or_identifiers": "the person is identifiable; the stock licence is what covers that. No brand mark, nameplate or serial number is readable in the published frame."
+    }
+  ],
+  "_open": [
+    "Two further subjects remain unfilled and are NOT faked: a macro of a perforation or score pattern on flexible film, and a technician or quality inspector at real equipment. No asset in this repository shows either.",
+    "A newly licensed Envato download cannot reach this repository from the working session: the Downloads folder is not mounted. The file has to arrive in the repository or in the chat before it can be placed."
+  ]
+}
