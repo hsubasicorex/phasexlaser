@@ -304,3 +304,12 @@
 - [Réparation, remplacement et épissure de câbles de transport de faisceau](https://phasexlaser.com/fr/industrial-laser-service/fiber-delivery-cable-repair/)
 - [Reparación, reemplazo y empalme de cables de transporte de haz](https://phasexlaser.com/es/industrial-laser-service/fiber-delivery-cable-repair/)
 - [Reparatur, Austausch und Spleißen von Faserlaser-Übertragungskabeln](https://phasexlaser.com/de/industrial-laser-service/fiber-delivery-cable-repair/)
+
+## Laser equipment relocation and recommissioning
+
+PhaseX provides technical disassembly, documentation, reinstallation, and agreed functional checks. The customer arranges lifting and transport. Services include industrial cutting machines with automation, Esko CDI systems, roll-fed converting lasers, and inline laser coding equipment.
+
+- [Relocation and recommissioning — English](https://phasexlaser.com/industrial-laser-service/laser-machine-relocation/)
+- [Démontage et remise en service — Français](https://phasexlaser.com/fr/industrial-laser-service/laser-machine-relocation/)
+- [Desmontaje y puesta en marcha — Español](https://phasexlaser.com/es/industrial-laser-service/laser-machine-relocation/)
+- [Demontage und Wiederinbetriebnahme — Deutsch](https://phasexlaser.com/de/industrial-laser-service/laser-machine-relocation/)
